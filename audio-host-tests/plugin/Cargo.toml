@@ -1,0 +1,15 @@
+[package]
+name = "audio-host-tests-probe"
+version = "0.1.0"
+edition = "2021"
+publish = false
+license = "MIT OR Apache-2.0"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+vst3 = "0.3"
+clap-sys = "0.5"
+
+[workspace]
